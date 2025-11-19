@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login F1</title>
+
+    <!-- Boxicons (necessário para os ícones bxs-user / bxs-lock / etc.) -->
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+
+    <link rel="stylesheet" href="assets/css/pages/login/login.css">
+    <script src="https://kit.fontawesome.com/3672f98f08.js" crossorigin="anonymous"></script>
+    <link rel="shortcut icon" href="assets/img/F1-Logo.png" type="image/x-icon">
+</head>
+
+<body>
+    <a href="index.html" class="btn">
+        <i class="fa-solid fa-arrow-left"></i> Voltar
+    </a>
+
+    <main class="container">
+        <form>
+            <h1>FÓRMULA 1</h1>
+
+            <div class="box">
+                <input placeholder="Usuário" type="text" required minlength="4" autocomplete="username">
+                <i class='bx bxs-user'></i>
+            </div>
+
+            <div class="box">
+                <input placeholder="E-mail" type="email" required autocomplete="email">
+                <i class='bx bxs-envelope'></i>
+            </div>
+
+            <div class="box">
+                <input placeholder="Senha" type="password" required autocomplete="current-password">
+                <i class='bx bxs-lock-alt'></i>
+            </div>
+
+            <div class="remember">
+                <label>
+                    <input type="checkbox">
+                    Lembrar senha
+                </label>
+
+                <a href="https://support.google.com/accounts/answer/7682439?hl=pt-BR" target="_blank">
+                    Esqueci minha senha
+                </a>
+            </div>
+
+            <button type="submit" class="btn-login">Login</button>
+        </form>
+    </main>
+
+    <footer>
+        
+    </footer>
+</body>
+
+</html>

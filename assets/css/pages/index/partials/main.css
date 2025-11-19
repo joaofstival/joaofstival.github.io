@@ -1,0 +1,209 @@
+/*PRINCIPAL*/
+
+.principal {
+    text-align: center;
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 2rem;
+    overflow: hidden;
+}
+
+.principal::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url(../../../../img/fundo_senna.jpg) center/cover no-repeat;
+    filter: grayscale(1); 
+    z-index: -1;
+}
+
+.principal .title2{
+    font-size: var(--title);
+    line-height: 3.5rem;
+}
+
+.principal .title2 span{
+    font-family: 'race';
+    color: var(--color-primary);
+}
+
+.principal p{
+    font-size: var(--p-size);
+    background-color: var(--color-primary);
+    padding: 0.8rem 2rem; 
+    font-weight: 500;
+    border-radius: 20px;
+}
+
+/*CONTEINER1 */
+
+.conteiner1 {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, var(--white1) 0%, #ececec 60%);
+    height: 100vh;
+    overflow: hidden;
+    color: var(--color-bg);
+    padding: 0 3rem;
+}
+
+
+.conteiner1::before {
+    content: "";
+    position: absolute;
+    bottom: -120px;
+    left: -150px;
+    width: 40rem;
+    height: 20rem;
+    background: radial-gradient(ellipse at center, rgba(255, 38, 0, 0.993) 0%, rgba(124, 0, 0, 0.411) 70%, transparent 100%);
+    filter: blur(60px);   
+    z-index: 0;
+}
+
+.conteiner1::after {
+    content: "";
+    position: absolute;
+    bottom: 70vh;
+    right: -120px;
+    width: 40rem;
+    height: 20rem;
+    background: radial-gradient(ellipse at center, rgba(255, 38, 0, 0.993) 0%, rgba(124, 0, 0, 0.411) 70%, transparent 100%);
+    filter: blur(60px);   
+    z-index: 0;
+}
+
+.pilot-img {
+    position: absolute;
+    left: -10vw;
+    bottom: -4rem;
+    width: 65rem;
+    transform: rotateY(180deg);
+    z-index: 1;
+}
+
+.content {
+    margin-left: 25vw;
+    max-width: 600px;
+    padding: 4rem;
+}
+
+.conteiner1 .content .title{
+    position: relative;
+}
+
+.conteiner1 .content .title::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 40%; 
+    height: 3px;
+    background: #e10600;
+}
+
+.conteiner1 .content p{
+    font-size: var(--p-size);
+}
+
+/*CONTEINER 2*/
+.conteiner2 {
+    background: linear-gradient(to bottom, var(--color-bg) 0%, #070707 90%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 6rem 2rem;
+}
+
+.conteiner2 .box {
+    display: flex;
+    align-items: center;
+    margin: 4rem 0 ;
+    width: 95%;
+    max-width: 1400px;
+    padding: 3rem;
+    border-radius: 1.5rem;
+    background: #111;
+    gap: 3rem;
+    min-height: 45vh;
+}
+
+.conteiner2 .box img {
+    width: 45%;
+    height: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+.conteiner2 .content-champion {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.conteiner2 .title3 {
+    font-size: 2.4rem;
+    color: var(--color-primary);
+    border-bottom: 4px solid var(--color-primary);
+    padding-bottom: 0.7rem;
+}
+
+.conteiner2 p {
+    font-size: 1.35rem;
+    color: var(--color-text);
+    line-height: 2.1rem;
+}
+
+/*CONTEINER 3*/
+.conteiner3 {
+    min-height: 60vh;
+    width: 100vw;
+    background: radial-gradient(circle, var(--white1) 0%, #ececec 60%);
+    padding: 4rem 5rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    color: var(--color-bg);
+    box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.3);
+}
+
+.conteiner3 iframe {
+    width: 600px;
+    height: 450px;
+    border: none;
+    border-radius: 14px;
+}
+
+.map-box {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.map-text {
+    flex: 1;
+    font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+}
+
+.map-text .title {
+    font-size: 2.4rem;
+    font-weight: 700;
+}
+
+.map-text p {
+    font-size: 1.2rem;
+    font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+    line-height: 1.7rem;
+}
